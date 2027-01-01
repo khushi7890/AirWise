@@ -135,10 +135,8 @@ Release 1.0 was finished in April 2026 and handed over for a future capstone tea
 ## Team
 
 - **Julia Duffy:** database, cloud setup, web admin portal, and lesson content
-- **Khushi Shah:** data layer, sensors, action plans, accounts, tasks, and the lesson and quiz experience
+- **Khushi Shah:** data layer, sensors, action plans, accounts and authentication, tasks, profile and settings, the module, lesson, and quiz experience
 - **C. Wyatt Bruchhauser:** backend architecture, module completion, and badges
 - **Dane Vincentio:** app design and front-end development
 
-With thanks to our sponsors, David Johnson, Kerry Kelly, and Nancy Daher, and to everyone who tested the app. The project was sponsored by the EPA and the University of Utah. This case study is my own summary and does not represent the views of either.
-
-Screenshots are from our team's poster and [demo video](https://www.youtube.com/watch?v=8tUnvNb23H0).
+As well as our sponsors, David Johnson, Kerry Kelly, and Nancy Daher.
