@@ -12,7 +12,7 @@ Senior capstone project, University of Utah, 2025–2026 · [**Watch the 10-minu
   </tr>
 </table>
 
-> This page describes the project and my part in it. The source code is not published here.
+> This page describes the project and my part in it. The source code is not published here, because it is owned by our sponsors, the EPA and the University of Utah Chemical Engineering Dept, and will be released when AirWise launches.
 
 ## The problem
 
