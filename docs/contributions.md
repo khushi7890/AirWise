@@ -2,9 +2,7 @@
 
 [← Back to the overview](../README.md)
 
-This case study says a lot about what I built. This page shows where those claims come from.
-
-**In short:** I wrote about 30% of the code in a four-person project, and nearly all of it in the areas I led.
+**In short:** I wrote about 30% of the code, and nearly all of it in the areas I led.
 
 ## Areas I led
 
@@ -41,7 +39,7 @@ The share of lines last written by me, just before release 1.0:
 | Web admin portal | 0 | 8,565 | 0% |
 | **Everything** | **6,950** | **23,262** | **30%** |
 
-**I didn't work on the web portal's interface.** Julia designed it, led it, and wrote about 90% of its code, with Dane contributing the rest. That's why my overall share is lower than my share of the mobile app and backend.
+**I didn't work on the web portal's interface.** Julia designed it, led it, (crushed it!) and wrote about 90% of its code, with Dane contributing the rest. 
 
 ## Commits over time
 
@@ -58,7 +56,7 @@ I made 102 of the team's 413 commits, on 40 different days.
 
 Merge commits aren't counted.
 
-## How I counted
+## Git commands (how it's counted)
 
 - **Lines** come from `git blame`, which records who last changed each line. Blank lines and whitespace-only changes are ignored.
 - **Files** are the Dart and Python source files. Generated configuration, images, and libraries are left out.
@@ -80,5 +78,5 @@ Some of us committed under more than one name, so each person's names need to be
 
 - **The project's repository is private,** on the University of Utah's GitLab. You can't check these figures from here, but I'm happy to talk through any of the work.
 - **Lines aren't value.** A short fix can matter more than a long screen. As a team, we didn't believe in judging work by line counts.
-- **Git misses a lot:** visual design, database setup, lesson writing, sponsor meetings, testing, and solving problems together. Much of my teammates' most important work is in that list.
+- **Git misses a lot:** visual design, database setup, lesson writing, sponsor meetings, testing, and solving problems together. Much of my teammates' most important work happened here.
 - **Blame shows the last person to edit a line,** not always the one who first wrote it.
