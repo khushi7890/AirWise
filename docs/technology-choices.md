@@ -6,7 +6,7 @@ Here is what we used, why we chose it, and how it held up.
 
 ## Flutter for the apps
 
-**Why:** our sponsors wanted the app on both Android and iPhone, and four students couldn't build two separate apps. Flutter makes both from one set of code.
+**Why:** our sponsors wanted the app on both Android and iPhone. The need for cross-platform development left us with two major options: Flutter and React Native. The smoothness of UI transitions that comes from flutter widgets, and Dane's familiarity with it, caused us to go with Flutter. This came in handy later on when Flutter adapted fairly seamlessly to build our web admin UI.
 
 **How it held up:** well. We used it for the web portal too, so the team didn't have to learn another tool. We mostly developed on Android, and getting the iPhone version running near the end took real effort. The first tests on real phones also exposed sizing and image problems that the simulator had hidden.
 
