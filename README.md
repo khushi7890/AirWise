@@ -68,7 +68,7 @@ I didn't work on the web admin portal's interface. That was Julia's excellent wo
 | Page | What's in it |
 | --- | --- |
 | [A walk through the app](docs/walkthrough.md) | One teacher's experience, screen by screen |
-| [Background](docs/background.md) | Why indoor air matters, and what the numbers mean |
+| [Background](docs/background.md) | Why this matters |
 | [Timeline](docs/timeline.md) | From the first sponsor meeting to release 1.0 |
 
 **The features in depth**
