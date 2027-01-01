@@ -24,19 +24,19 @@ Here is what we used, why we chose it, and how it held up.
 
 ## Firestore for the database
 
-**Why:** it's flexible. We could add new information without restructuring what was already there, which suited a project whose features kept changing.
+**Why:** Firestore is a NoSQL database. It stores data as flexible documents instead of tables with fixed columns, so we could add new information without restructuring what was already there. That suited a project whose features kept changing.
 
-**How it held up:** flexibility has a cost. The database won't stop you from saving something in the wrong shape, so we wrote strict checks in the backend to do that job.
+**How it held up:** flexibility has a cost. A SQL database rejects data that doesn't fit its tables, but Firestore will save almost any shape, so we used Pydantic in the backend to do that checking. It also can't join related data the way SQL can, so we sometimes had to make extra reads or store the same information in two places. For example, we stored the link between users and schools on both sides, so each user listed their school and each school listed its users. That made lookups easy in both directions, but every change had to update both records or they would stop matching.
 
 ## Firebase Authentication
 
-**Why:** handling passwords safely is hard, and it's a solved problem. Firebase also sends the verification emails.
+**Why:** handling passwords safely, and security in general is a difficult, high-consequence endeavor. Firebase solved this problem, and included seamless infrastructure to send the verification emails.
 
 **How it held up:** reliable, and it let us avoid storing passwords ourselves.
 
 ## Google Cloud Run for hosting
 
-**Why:** we first planned to use Amazon Web Services. Since our database and sign-in were already with Google, keeping the server there was simpler.
+**Why:** Since our database and sign-in were already with Google, keeping the server there was simpler.
 
 **How it held up:** the first deployment took several attempts. Packaging the server in a container solved it, and updates became routine.
 
