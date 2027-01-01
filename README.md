@@ -2,7 +2,7 @@
 
 **A mobile app and web portal that help schools understand and improve their indoor air quality.**
 
-Senior capstone project, University of Utah, 2025–2026 · [**Watch the 10-minute demo**](https://www.youtube.com/watch?v=8tUnvNb23H0)
+Senior capstone project, University of Utah, September 2025 – April 2026 · [**Watch the 10-minute demo**](https://www.youtube.com/watch?v=8tUnvNb23H0)
 
 <table>
   <tr>
@@ -12,21 +12,25 @@ Senior capstone project, University of Utah, 2025–2026 · [**Watch the 10-minu
   </tr>
 </table>
 
-> This page describes the project and my part in it. The source code is not published here.
+> This repo is a case study of eight months of work and my part in it. The source code is not published here.
 
 ## The problem
 
-Poor indoor air affects students' health and learning, but air quality readings are hard to act on if you aren't an expert. AirWise turns live sensor data into plain explanations, short lessons, and clear next steps for teachers, students, and maintenance staff.
+Students spend six to seven hours a day inside school buildings, and poor indoor air is linked to asthma, absences, fatigue, and trouble focusing. Good guidance exists, but much of it is long checklists and fine print that busy school staff don't have time for.
+
+AirWise is part of a $6.5 million grant from the U.S. Environmental Protection Agency (EPA) to the University of Utah. Our job was to turn that guidance, along with live sensor data, into something a teacher could use in a few minutes.
 
 ## What it does
 
-- **Live air quality:** indoor and outdoor readings for a school, with detail on each pollutant
-- **Action plans:** steps for staff to follow when a sensor reading triggers a warning
-- **Learning modules:** short lessons and quizzes, assigned by role
-- **Tasks:** one-time and recurring tasks, linked to the modules people complete
-- **Hazard reports:** staff can report a problem with photos, and the school's administrator is emailed
-- **Badges:** recognition for progress
-- **Web admin portal:** administrators manage members, assign modules and tasks, and follow progress
+| | |
+| --- | --- |
+| **Monitor** | Live indoor and outdoor air quality, with plain explanations of each pollutant |
+| **Respond** | Action plans with steps to follow when readings cross a warning level |
+| **Learn** | Short lessons and quizzes on topics such as mold, ventilation, and CO₂ |
+| **Act** | One-time and recurring tasks, tied to the lessons people complete |
+| **Report** | Hazard reports with photos, emailed to the school's administrator |
+| **Earn** | Badges for finishing lessons and tasks |
+| **Manage** | A web portal where administrators manage staff and assign lessons and tasks |
 
 <table>
   <tr>
@@ -41,31 +45,28 @@ Poor indoor air affects students' health and learning, but air quality readings 
   <b>Web admin portal:</b> assigning learning modules
 </p>
 
-## What I built
+## My role: data layer engineer
 
-I worked across the stack, mainly on the logic that connects the app's features to each other and to the server.
+I built the part of AirWise that connects everything: the service layer between the app and our server, and the backend behind sensors, action plans, and accounts.
 
-- **App-to-server connection:** I wrote nearly all of the mobile app's service layer, which handles every call from the Flutter app to our FastAPI backend and sends the user's Firebase sign-in token so the server knows who is asking
-- **Sensor data:** the backend code that finds, compares, and stores readings, and much of the logic behind the home screen that shows them
-- **Sensor-triggered action plans:** the server logic that compares readings with warning levels and returns the steps to follow
-- **Accounts:** mobile sign-up, login, and email verification with Firebase Auth, plus profile, logout, and account deletion
-- **Tasks page:** completing tasks, recurring tasks, and opting in to related tasks after finishing a module
-- **Quiz page:** the quiz flow inside each learning module
-- **Report emails:** sending hazard reports, with up to three photos, to the school's administrator
+- **Sensor integration:** connected AirWise to Tellus and EPA AirNow, found the nearest sensors to each school, and saved readings hourly
+- **Action plans:** built the feature that compares readings with warning levels and returns the steps to follow
+- **Accounts:** sign-up with email verification, login, joining a school by code, profile, and account deletion
+- **Service layer:** one place in the app that builds every request and attaches the user's sign-in token
+- **Tasks:** completing, undoing, and opting in to tasks, with recurring schedules and due dates
+- **Lessons and quizzes:** navigation between pages, lessons, and modules, plus quiz scoring
+- **Report emails:** formatted emails to administrators with photos attached
 
-## Problems I worked through
+## Read more
 
-**Finding the right sensor for a school.** A school signs up with a street address, not a sensor ID. The backend converts the address to coordinates, then looks for the nearest public sensors. Indoor readings only count within half a mile, because air inside a distant building says little about your classroom. Outdoor readings can come from farther away. When both Tellus and EPA AirNow have outdoor data, the app uses whichever source is closer.
-
-**Handling missing data.** Many schools have no sensor nearby, and many sensors don't measure every pollutant. The backend returns data in the same shape either way, so the app can say that no sensor is available instead of breaking or showing a misleading zero.
-
-**Limiting calls to outside services.** Each school's latest readings are saved with a timestamp and only fetched again once they are more than an hour old, so opening the app doesn't trigger a new sensor request every time.
-
-**Turning numbers into action.** Each action plan is stored with a pollutant and a warning level. The server checks a school's readings against those levels and returns only the plans that apply, so plans can be added or adjusted in the database without changing the app.
-
-**Recurring tasks without a scheduler.** Completing a recurring task saves the date it is next due. When the user's tasks are next loaded, any that have come due go back on the list, so no background job is needed.
-
-**Verifying email before creating an account.** The app waits for the user to click the link in their email, checks every few seconds, and only then creates their profile and adds them to their school.
+| Page | What's in it |
+| --- | --- |
+| [Timeline](docs/timeline.md) | From the first sponsor meeting to release 1.0 |
+| [Design process](docs/design-process.md) | Early designs next to the finished app, and the features we dropped |
+| [User research](docs/user-research.md) | What teachers, sponsors, and peers told us, and what we changed |
+| [How it works](docs/how-it-works.md) | The design of the app and backend, with diagrams |
+| [Problems I worked through](docs/problems-solved.md) | Sensors, action plans, recurring tasks, quizzes, accounts, and email |
+| [What I learned](docs/lessons-learned.md) | What I'd do differently, and what should come next |
 
 ## How it fits together
 
@@ -84,22 +85,23 @@ flowchart LR
 | Area | Tools |
 | --- | --- |
 | Mobile and web | Flutter, Dart, GetX |
-| Backend | Python, FastAPI |
-| Data and accounts | Firestore, Firebase Auth |
+| Backend | Python, FastAPI, Pydantic |
+| Data and accounts | Firestore, Firebase Auth, Cloud Storage |
+| Testing | Pytest, Postman |
 | Hosting and deployment | Google Cloud Run, Docker, Firebase Hosting, GitLab CI/CD |
-| Air quality data | Tellus, EPA AirNow |
-| Address lookup | Google Maps Geocoding API |
+| Design and planning | Figma, GitLab issue boards |
 
-## What I'd improve next
+## Where it stands
 
-- Notify staff when an action plan is triggered, instead of waiting for them to open the app
-- Add automated tests for the sensor and action plan logic
-- Show how a school's air quality changes over time, not just the latest reading
+Release 1.0 was finished in April 2026 and handed over for a future capstone team to continue. It isn't in the app stores yet.
 
 ## Team
 
-Built by Julia Duffy, Khushi Shah, C. Wyatt Bruchhauser, and Dane Vincentio.
+- **Julia Duffy:** database, cloud setup, web admin portal, and lesson content
+- **Khushi Shah:** data layer, sensors, action plans, accounts, and tasks
+- **C. Wyatt Bruchhauser:** backend architecture, module completion, and badges
+- **Dane Vincentio:** app design and front-end development
 
-Faculty sponsor: Prof. David Johnson. The project was sponsored by the U.S. Environmental Protection Agency and the University of Utah. This page is my own summary and does not represent the views of either.
+With thanks to our sponsors, David Johnson, Kerry Kelly, and Nancy Daher, and to everyone who tested the app. The project was sponsored by the EPA and the University of Utah. This case study is my own summary and does not represent the views of either.
 
 Screenshots are from our [capstone demo video](https://www.youtube.com/watch?v=8tUnvNb23H0), published by the Kahlert School of Computing.
