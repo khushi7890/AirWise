@@ -76,8 +76,6 @@ flowchart LR
 
 ## Team
 
-Built by Julia Duffy, Khushi Shah, C. Wyatt Bruchhauser, and Dane Vincentio.
+Built by Khushi Shah, Julia Duffy, C. Wyatt Bruchhauser, and Dane Vincentio.
 
-Faculty sponsor: Prof. David Johnson. The project was sponsored by the U.S. Environmental Protection Agency and the University of Utah. This page is my own summary and does not represent the views of either.
-
-Screenshots are from our [capstone demo video](https://www.youtube.com/watch?v=8tUnvNb23H0), published by the Kahlert School of Computing.
+Faculty sponsor: Prof. David Johnson. The project was sponsored by the U.S. Environmental Protection Agency and the University of Utah. 
