@@ -59,7 +59,7 @@ I built the part of AirWise that connects everything: the service layer between 
 
 I wrote about 30% of the project's code, including nearly all of the service layer, sensor, action plan, and lesson code. See [my contributions, measured with Git](docs/contributions.md).
 
-I didn't work on the web admin portal's interface. That was Julia's excellent work, with a bit of help from Dane.
+I didn't work on the web admin portal's interface. That was Julia's excellent work, with a bit of help from Dane. Much of the web admin backend shared and repurposed the mobile app's backend, with some new FastAPI routes and endpoints written to support specific web admin features. 
 
 ## Explore the project
 
