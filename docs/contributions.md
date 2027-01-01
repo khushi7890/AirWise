@@ -15,7 +15,7 @@ The share of lines last written by me, just before release 1.0:
 | Action plans, backend | 122 | 122 | **100%** | `██████████` |
 | Hazard report backend, including emails | 130 | 130 | **100%** | `██████████` |
 | Lesson and quiz screens and navigation | 1,214 | 1,263 | **96%** | `██████████` |
-| Service layer between app and server | 666 | 699 | **95%** | `██████████` |
+| **Service layer between app and server** | 666 | 699 | **95%** | `██████████` |
 
 ## Areas I shared
 
