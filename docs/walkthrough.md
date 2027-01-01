@@ -10,7 +10,17 @@ Mr. Cole creates an administrator account on the web portal and registers the sc
 
 ## 2. Joining
 
-Ms. Rivera downloads the app, enters her name and email, and chooses "Teacher" as her role. She picks her school and types in the join code. AirWise emails her a link. As soon as she opens it, the app notices and finishes creating her account.
+<table>
+  <tr>
+    <td align="center"><img src="../images/welcome.png" width="220" alt="Welcome screen with buttons to create an account or log in"><br><b>Welcome</b></td>
+    <td align="center"><img src="../images/register.png" width="220" alt="Registration form asking for name, email, password, school, role and school code"><br><b>Create an account</b></td>
+    <td align="center"><img src="../images/login.png" width="220" alt="Sign in screen with email and password"><br><b>Log in</b></td>
+  </tr>
+</table>
+
+Ms. Rivera downloads the app and taps **Create your account**. She enters her name, email, and a password, then picks her school, chooses "Teacher" as her role, and types in the code Mr. Cole gave her. If something is wrong, such as a mistyped code, the message appears right beside that field.
+
+AirWise emails her a link. As soon as she opens it, the app notices, finishes creating her account, and takes her to the login screen with her details already filled in.
 
 ## 3. Checking the air
 
@@ -56,6 +66,17 @@ Later, a CO₂ reading rises above its warning level. The home screen shows that
 
 She notices a brown stain on the ceiling. She describes it, attaches a photo, and sends it. The app tells her the report went to her school's administrator, and Mr. Cole receives an email with her description, her contact details, and the photo.
 
-## 8. Seeing progress
+## 8. Managing her account
+
+<p align="center"><img src="../images/menu.png" width="220" alt="Menu with My Profile, Badges, Settings and Logout"></p>
+
+The menu leads to everything about Ms. Rivera herself:
+
+- **My Profile** shows her name, role, email, school, and the date she joined, with a picture that matches her role
+- **Badges** shows what she has earned and what's still ahead
+- **Settings** is where she can delete her account. The app asks her to confirm first, because it can't be undone.
+- **Logout** signs her out and clears her information from the app, so the next person on a shared phone starts fresh
+
+## 9. Seeing progress
 
 Ms. Rivera earns badges as she finishes lessons and tasks. On the web portal, Mr. Cole can see what each staff member has been assigned, and give the maintenance team a task to inspect the ceiling.

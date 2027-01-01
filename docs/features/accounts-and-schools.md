@@ -2,7 +2,7 @@
 
 [← Back to the overview](../../README.md)
 
-**My part:** mobile sign-up, email verification, login, profiles, account deletion, joining a school, and the sign-in checks on requests. Julia set up Firebase Authentication and built school management on the web.
+**My part:** I built the app's authentication with Firebase, from the first login screen to the server's check on every request. That includes sign-up, email verification, profiles, account deletion, and joining a school. Julia built school management and sign-in for the web portal.
 
 ## Signing up
 
@@ -42,7 +42,7 @@ In our prototype, the app told the server which user it was. That worked for a d
 
 I changed this in January. Now Firebase gives the app a signed, short-lived token. Every request includes it, and the server checks it before doing anything. The user's identity comes from the verified token and not from anything the app claims.
 
-This created an occasional bug: valid requests were sometimes refused because the clocks on two machines disagreed slightly, so a new token looked like it came from the future. Allowing a small difference in time fixed it.
+One odd bug followed: valid requests were sometimes refused because the clocks on two machines disagreed slightly, so a new token looked like it came from the future. Allowing a small difference in time helped, although [not as much as I first tried to allow](../problems-solved.md#ten-minutes).
 
 ## Schools and roles
 
@@ -55,6 +55,6 @@ Actions such as viewing members' progress are checked on the server, so hiding a
 
 ## Leaving
 
-People can delete their account from the app. This runs a serious of cleanup processes through the database, removing the user object from structures it is tied to, such as its school, and lessons, tasks, and badges which have been assigned to them.
+People can delete their account from the app.
 
-Logging out also took more care than expected. Parts of the app stay in memory for speed, and early versions could briefly show one person's tasks to the next. Logout now clears those parts as well. 
+Logging out took more care than expected. Parts of the app stay in memory for speed, and early versions could briefly show one person's tasks to the next. Logout now clears those parts as well.

@@ -2,7 +2,7 @@
 
 [← Back to the overview](../../README.md)
 
-**My part:** the sensor connections, the logic for choosing and storing readings, and the action plan backend. Dane designed the gauge and the sensor screens.
+**My part:** I coded these features from the backend to the screens: the sensor connections, the logic for choosing and storing readings, the indoor and outdoor switch, the explanations, and all of the action plan feature. I also designed the pollutant list (the middle screen below). Dane designed the gauge and built its first version, which I then connected to live data and extended.
 
 <table>
   <tr>

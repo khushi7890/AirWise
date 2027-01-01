@@ -47,7 +47,31 @@ One thing often surprises people: CO₂ isn't part of the index. A room can have
 
 ## What already existed
 
-The EPA offers a large collection of [guidance for schools](https://www.epa.gov/iaq-schools), including checklists, action kits, and an app. The information is solid. The trouble is using it. Everyone gets much the same long lists, so a teacher may have to read through ventilation checks meant for maintenance staff.
+The EPA offers a large collection of [guidance for schools](https://www.epa.gov/iaq-schools), including checklists, action kits, and an app. The information is solid. The trouble is using it.
+
+These two screens are from the EPA's existing app, IAQ Tools for Schools:
+
+<table>
+  <tr>
+    <td align="center"><img src="../images/epa-checklist.png" width="260" alt="EPA app waste management checklist with seven yes, no or not applicable questions on one screen"><br><b>A checklist</b></td>
+    <td align="center"><img src="../images/epa-action-kit.png" width="260" alt="EPA app action kit page with a dense paragraph, PDF links and an Excel file"><br><b>Guidance documents</b></td>
+  </tr>
+</table>
+
+**The checklist is a paper form on a phone.** This one covers waste management. Seven questions are squeezed into a single screen, more follow below, and each has three small circles to tap. The questions mix jobs, too. Few teachers could say whether the dumpsters are far enough from the building's air intakes, but the form asks everyone.
+
+**It asks, but it doesn't help.** Nothing on the screen explains why a question matters, or what to do if the answer is "no."
+
+**The guidance is a stack of documents.** The second screen offers a PDF and even an Excel spreadsheet, which are hard to read on a phone. A teacher with five minutes between classes won't get far.
+
+The same kind of information in AirWise looks like this:
+
+<table>
+  <tr>
+    <td align="center"><img src="../images/tasks.png" width="260" alt="AirWise task list with a few clear tasks grouped by urgency"><br><b>A short list of tasks</b></td>
+    <td align="center"><img src="../images/lesson-page.png" width="260" alt="AirWise lesson page with a picture and short text"><br><b>A short lesson</b></td>
+  </tr>
+</table>
 
 We wanted to improve on that in three ways:
 

@@ -57,7 +57,7 @@ Firebase handles passwords, so our own database never stores them. After sign-in
 
 ## Keeping bad data out
 
-Our database accepts almost any shape of data, which makes it easy to save something broken by accident. The backend uses Pydantic to check every record against a defined format before using it or sending it to the app, so mistakes show up right away instead of causing odd behavior later. 
+Our database accepts almost any shape of data, which makes it easy to save something broken by accident. The backend checks every record against a defined format before using it or sending it to the app, so mistakes show up right away instead of causing odd behavior later.
 
 ## Testing
 

@@ -59,7 +59,7 @@ I built the part of AirWise that connects everything: the service layer between 
 
 I wrote about 30% of the project's code, including nearly all of the service layer, sensor, action plan, and lesson code. See [my contributions, measured with Git](docs/contributions.md).
 
-I didn't work on the web admin portal's interface. That was Julia's excellent work, with a bit of help from Dane. Much of the web admin backend shared and repurposed the mobile app's backend, with some new FastAPI routes and endpoints written to support specific web admin features. 
+I didn't work on the web admin portal's interface. That was Julia's excellent work, with a bit of help from Dane.
 
 ## Explore the project
 
@@ -68,7 +68,7 @@ I didn't work on the web admin portal's interface. That was Julia's excellent wo
 | Page | What's in it |
 | --- | --- |
 | [A walk through the app](docs/walkthrough.md) | One teacher's experience, screen by screen |
-| [Background](docs/background.md) | Why this matters |
+| [Background](docs/background.md) | Why indoor air matters, and what the numbers mean |
 | [Timeline](docs/timeline.md) | From the first sponsor meeting to release 1.0 |
 
 **The features in depth**
@@ -94,7 +94,7 @@ I didn't work on the web admin portal's interface. That was Julia's excellent wo
 | --- | --- |
 | [How it works](docs/how-it-works.md) | The design of the app and backend, with diagrams |
 | [Technology choices](docs/technology-choices.md) | What we used, why, and how it held up |
-| [Problems I worked through](docs/problems-solved.md) | The hardest parts of my work |
+| [Problems I worked through](docs/problems-solved.md) | What broke, what I got wrong, and what I learned from it |
 | [Testing and quality](docs/testing-and-quality.md) | Automated tests, trying to break it, and known gaps |
 
 **Looking back**
@@ -135,8 +135,10 @@ Release 1.0 was finished in April 2026 and handed over for a future capstone tea
 ## Team
 
 - **Julia Duffy:** database, cloud setup, web admin portal, and lesson content
-- **Khushi Shah:** data layer, sensors, action plans, accounts and authentication, tasks, profile and settings, the module, lesson, and quiz experience
+- **Khushi Shah:** data layer, sensors, action plans, accounts, tasks, and the lesson and quiz experience
 - **C. Wyatt Bruchhauser:** backend architecture, module completion, and badges
 - **Dane Vincentio:** app design and front-end development
 
-As well as our sponsors, David Johnson, Kerry Kelly, and Nancy Daher.
+With thanks to our sponsors, David Johnson, Kerry Kelly, and Nancy Daher, and to everyone who tested the app. The project was sponsored by the EPA and the University of Utah. This case study is my own summary and does not represent the views of either.
+
+Screenshots are from our team's poster and [demo video](https://www.youtube.com/watch?v=8tUnvNb23H0).

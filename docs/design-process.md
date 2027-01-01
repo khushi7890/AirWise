@@ -70,4 +70,4 @@ We dropped it for two reasons. Reporting was one of the app's three main purpose
 ## Other changes of plan
 
 - **Hosting:** we planned to run the server on Amazon Web Services, but used Google Cloud Run, which kept it alongside our database and sign-in.
-- **Sensor updates:** we planned a job that would fetch readings around the clock. Instead, readings are fetched when someone needs them and reused for an hour, which is simpler and avoids wasted requests. This is because the Tellus API has a request limit of 8000 a month. This number is a constraint of the starter API key they granted us, and should grow when a better key is issued to the next team.
+- **Sensor updates:** we planned a job that would fetch readings around the clock. Instead, readings are fetched when someone needs them and reused for an hour, which is simpler and avoids wasted requests.
